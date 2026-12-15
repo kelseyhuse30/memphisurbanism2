@@ -73,7 +73,8 @@
       {
         "group": "Housing",
         "pages": [
-          "housing-groups-and-events"
+          "housing-groups-and-events",
+          "resources"
         ],
         "icon": "house"
       },
@@ -91,7 +92,8 @@
           "memphis-planning-documents",
           "research-tools",
           "relevant-newsletters-and-accounts-to-follow",
-          "starting-a-business"
+          "starting-a-business",
+          "memphis-neighborhood-groups"
         ]
       }
     ],
