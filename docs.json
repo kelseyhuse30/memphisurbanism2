@@ -67,7 +67,8 @@
           "transit",
           "transit-alternatives",
           "mata-timeline",
-          "transit-groups"
+          "transit-groups",
+          "locate-bus-lines-and-schedules"
         ],
         "icon": "bus-alt"
       },
